@@ -166,7 +166,8 @@ public class PlayerJdbcRepository implements PlayerRepository {
         Players players = loadAllPlayers();
         return List.of(
                 new KTRUpdate(players.get(21691), LocalDate.of(2024, 1, 1), KTR.of(7.2)),  // Vereckey Mátyás
-                new KTRUpdate(players.get(25211), LocalDate.of(2026, 1, 1), KTR.of(6.6))); // Jelfy Maximilián
+                new KTRUpdate(players.get(25211), LocalDate.of(2026, 1, 1), KTR.of(6.6)),  // Jelfy Maximilián
+                new KTRUpdate(players.get(26033), LocalDate.of(2026,12,18), KTR.of(3.5))); // Spáda Valentin
     }
 
 }
